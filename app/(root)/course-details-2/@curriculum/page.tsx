@@ -1,3 +1,4 @@
+import CommentsSection from "@/components/course/CommentsSection";
 import CourseProgress from "@/components/course/CourseProgress";
 import WeekSection from "@/components/course/WeekSection";
 
@@ -7,6 +8,7 @@ export default function Curriculum() {
       <h1 className="text-md lg:text-xl font-semibold">Topics for This Course</h1>
       <CourseProgress />
       <WeekSection />
+      <CommentsSection device='mobile'/>
     </section>
   )
 }

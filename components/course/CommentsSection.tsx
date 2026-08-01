@@ -5,13 +5,14 @@ import Image from "next/image"
 import CommentForm from "./CommentForm"
 import { useImmer } from "use-immer";
 
-const CommentsSection = () => {
+const CommentsSection = ({ device }: { device: string }) => {
   const [comments, setComments] = useImmer(courseComments);
 
   return (
-    <section className="flex flex-col gap-4">
-      <h1 className="text-xl lg:text-2xl font-semibold">Comments</h1>
-      <ul className="divide-y divide-gray-200">
+    <section 
+      className={`flex-col gap-4 ${device === 'mobile' ? 'flex lg:hidden' : 'hidden lg:flex'}`}>
+      <h1 className="section-heading">Comments</h1>
+      <ul className="list-divider">
         {comments.map((comment) => (
           <li key={comment.id}
             className="flex gap-6 py-4">

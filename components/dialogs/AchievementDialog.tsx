@@ -26,11 +26,11 @@ const AchievementDialog = ({ state, setState }: HelpDialogProps) => {
       <DialogContent>
         <DialogHeader className="gap-4">
           <DialogTitle className="text-center font-bold">Leaderboard</DialogTitle>
-          <DialogDescription>
+          <>
             <div className="flex gap-4 bg-[#F5F9FA] p-4">
-              <p className="text-right">
+              <div className="text-right">
                 {achievement?.message}
-              </p>
+              </div>
               <div className="flex-center">
                 <Image
                   src={`/assets/icons/${achievement?.icon}`}
@@ -42,7 +42,7 @@ const AchievementDialog = ({ state, setState }: HelpDialogProps) => {
             </div>
 
 
-          </DialogDescription>
+          </>
         </DialogHeader>
       </DialogContent>
     </Dialog>

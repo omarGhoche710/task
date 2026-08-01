@@ -10,7 +10,7 @@ export default function Content() {
       <HeroVideo />
       <CourseActions  />
       <CourseMaterials />
-      <CommentsSection />
+      <CommentsSection device="large-screen" />
     </section>
   )
 }

@@ -165,9 +165,32 @@
   @apply bg-primary text-primary-foreground px-4 py-2 rounded-lg font-medium transition-opacity hover:opacity-90;
 }
 
-/* usage: <div class="card-elevated"> */
-@utility card-elevated {
-  @apply bg-card text-card-foreground border border-border rounded-xl shadow-sm p-6;
+@utility section-heading {
+  @apply text-xl lg:text-2xl font-semibold;
+}
+
+@utility card-surface {
+  @apply bg-card text-card-foreground border border-border rounded-xl shadow-sm p-5;
+}
+
+@utility row-between {
+  @apply flex justify-between py-4 border-b border-gray-200 last:border-b-0;
+}
+
+@utility list-divider {
+  @apply divide-y divide-gray-200;
+}
+
+@utility muted-text {
+  @apply text-sm leading-6 text-gray-500;
+}
+
+@utility badge-answer {
+  @apply text-[#53BEB9] bg-[#F2FAF8] px-2 py-1 rounded;
+}
+
+@utility badge-duration {
+  @apply text-[#EA6B6D] bg-[#FDF2F4] px-2 py-1 rounded;
 }
 
 /* usage: <div class="container-fluid"> — full-bleed centered container,

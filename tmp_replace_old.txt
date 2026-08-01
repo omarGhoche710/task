@@ -1,0 +1,10 @@
+        <span
+          className={`absolute left-1/2 top-1/2 h-0.5 w-4 -translate-x-1/2 -translate-y-1/2 bg-gray-700 rounded transition-transform duration-300 ${
+            isExpanded ? '' : ''
+          }`}
+        />
+        <span
+          className={`absolute left-1/2 top-1/2 h-4 w-0.5 -translate-x-1/2 -translate-y-1/2 bg-gray-700 rounded transition-all duration-300 ${
+            isExpanded ? 'opacity-0 scale-y-0' : 'opacity-100 scale-y-100'
+          }`}
+        />

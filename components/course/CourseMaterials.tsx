@@ -7,12 +7,12 @@ const CourseMaterials = () => {
 
   return (
     <section>
-      <h1 className="text-xl lg:text-2xl font-semibold mb-6">Course Materials</h1>
-      <div className="flex flex-col lg:flex-row lg:gap-30 px-6 py-4 bg-white"
-        style={{ boxShadow: '0 0px 20px rgba(0,0,0,0.08)' }}>
+      <h1 className="section-heading mb-6">Course Materials</h1>
+      <div className="flex flex-col lg:flex-row lg:gap-30 rounded-md px-8 py-6"
+      style={{ boxShadow: '0 0px 20px rgba(0,0,0,0.08)' }}  >
         <ul className="lg:w-1/2">
           {leftMaterials.map((material, index) => (
-            <li key={index} className="flex justify-between py-4 border-b border-gray-200 lg:last:border-b-0">
+            <li key={index} className="row-between">
               <div className="flex gap-3">
                 <Image
                   src={`/assets/icons/${material.icon}`}
@@ -29,7 +29,7 @@ const CourseMaterials = () => {
         </ul>
         <ul className="lg:w-1/2">
           {rightMaterials.map((material, index) => (
-            <li key={index} className="flex justify-between py-4 border-b border-gray-200 last:border-b-0">
+            <li key={index} className="row-between">
               <div className="flex gap-3">
                 <Image
                   src={`/assets/icons/${material.icon}`}
