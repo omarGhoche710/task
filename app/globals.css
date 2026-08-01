@@ -173,7 +173,7 @@
 /* usage: <div class="container-fluid"> — full-bleed centered container,
    since v4 dropped the old .container defaults */
 @utility container-fluid {
-  @apply w-full mx-auto px-6 max-w-7xl;
+  @apply w-full mx-auto px-6 lg:px-8 max-w-7xl;
 }
 
 /* usage: <div class="wrapper"> — standard page-content wrapper, narrower

@@ -7,7 +7,8 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog"
-import { useRouter } from "next/navigation"
+import { Textarea } from "@/components/ui/textarea"
+import { useState } from "react";
 
 type HelpDialogProps = {
   state: boolean;
@@ -15,16 +16,18 @@ type HelpDialogProps = {
 };
 
 const HelpDialog = ({ state, setState }: HelpDialogProps ) => {
-  const router = useRouter();
+  const [input, setInput] = useState("");
 
   return (
     <Dialog open={state} onOpenChange={setState}>
       <DialogContent >
         <DialogHeader>
-          <DialogTitle>Help</DialogTitle>
+          <DialogTitle className="text-center font-bold">Ask a question</DialogTitle>
           <DialogDescription>
-            This action cannot be undone. This will permanently delete your account
-            and remove your data from our servers.
+            <Textarea 
+              value={input} 
+              onChange={(e) => setInput(e.target.value)} 
+              placeholder="Type your question here..." />
           </DialogDescription>
         </DialogHeader>
       </DialogContent>

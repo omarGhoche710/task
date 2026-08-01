@@ -34,7 +34,7 @@ const CourseActions = () => {
           <li
             key={action.id}
             onClick={() => handleAction(action)}
-            className="relative group border border-[#EAEAEA] rounded-[50%] w-10 h-10 flex-center"
+            className="relative group border border-[#EAEAEA] rounded-[50%] w-10 h-10 flex-center hover:bg-[#6D7174] hover:text-white transition-colors duration-300 cursor-pointer"
           >
             <action.icon className="h-5 w-5 cursor-pointer" />
 

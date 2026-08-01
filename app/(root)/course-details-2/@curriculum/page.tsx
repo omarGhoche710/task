@@ -1,3 +1,12 @@
+import CourseProgress from "@/components/course/CourseProgress";
+import WeekSection from "@/components/course/WeekSection";
+
 export default function Curriculum() {
-  return <h1 className="flex-1 text-brand-red min-h-[300vh]">Curriculum</h1>
+  return (
+    <section className="flex-1 w-full flex flex-col gap-6 lg:gap-10">
+      <h1 className="text-md lg:text-xl font-semibold">Topics for This Course</h1>
+      <CourseProgress />
+      <WeekSection />
+    </section>
+  )
 }

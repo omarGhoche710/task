@@ -7,7 +7,9 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog"
-import { useRouter } from "next/navigation"
+import Image from "next/image";
+import { achievementMessages } from "@/lib/data";
+import { score } from "@/lib/data";
 
 type HelpDialogProps = {
   state: boolean;
@@ -15,16 +17,31 @@ type HelpDialogProps = {
 };
 
 const AchievementDialog = ({ state, setState }: HelpDialogProps) => {
-  const router = useRouter()
+  const achievement = achievementMessages.find(
+    (item) => score >= item.minScore
+  );
 
   return (
     <Dialog open={state} onOpenChange={setState}>
       <DialogContent>
-        <DialogHeader>
-          <DialogTitle>Achievements</DialogTitle>
+        <DialogHeader className="gap-4">
+          <DialogTitle className="text-center font-bold">Leaderboard</DialogTitle>
           <DialogDescription>
-            This action cannot be undone. This will permanently delete your account
-            and remove your data from our servers.
+            <div className="flex gap-4 bg-[#F5F9FA] p-4">
+              <p className="text-right">
+                {achievement?.message}
+              </p>
+              <div className="flex-center">
+                <Image
+                  src={`/assets/icons/${achievement?.icon}`}
+                  alt={achievement?.label || "Achievement Icon"}
+                  width={60}
+                  height={60}
+                />
+              </div>
+            </div>
+
+
           </DialogDescription>
         </DialogHeader>
       </DialogContent>
