@@ -23,7 +23,14 @@ const AchievementDialog = ({ state, setState }: HelpDialogProps) => {
 
   return (
     <Dialog open={state} onOpenChange={setState}>
-      <DialogContent>
+      <DialogContent
+        className="
+          w-[calc(100%-1rem)]
+          max-w-sm
+          rounded-xl
+          sm:max-w-lg
+        "
+      >
         <DialogHeader className="gap-4">
           <DialogTitle className="text-center font-bold">Leaderboard</DialogTitle>
           <>
@@ -40,8 +47,6 @@ const AchievementDialog = ({ state, setState }: HelpDialogProps) => {
                 />
               </div>
             </div>
-
-
           </>
         </DialogHeader>
       </DialogContent>

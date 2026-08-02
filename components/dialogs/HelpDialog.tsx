@@ -15,18 +15,25 @@ type HelpDialogProps = {
   setState: React.Dispatch<React.SetStateAction<boolean>>;
 };
 
-const HelpDialog = ({ state, setState }: HelpDialogProps ) => {
+const HelpDialog = ({ state, setState }: HelpDialogProps) => {
   const [input, setInput] = useState("");
 
   return (
     <Dialog open={state} onOpenChange={setState}>
-      <DialogContent >
+      <DialogContent
+        className="
+          w-[calc(100%-1rem)]
+          max-w-sm
+          rounded-xl
+          sm:max-w-lg
+        "
+      >
         <DialogHeader>
           <DialogTitle className="text-center font-bold">Ask a question</DialogTitle>
           <DialogDescription>
-            <Textarea 
-              value={input} 
-              onChange={(e) => setInput(e.target.value)} 
+            <Textarea
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
               placeholder="Type your question here..." />
           </DialogDescription>
         </DialogHeader>
